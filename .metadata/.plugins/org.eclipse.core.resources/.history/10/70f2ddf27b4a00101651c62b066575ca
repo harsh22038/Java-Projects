@@ -1,0 +1,12 @@
+package com.javaoopconceptsdemo;
+
+public class Birds {
+	public void fly()
+	{
+		System.out.println("This bird can fly");
+	}
+	public  void description() {
+		System.out.println("");
+	}
+
+}

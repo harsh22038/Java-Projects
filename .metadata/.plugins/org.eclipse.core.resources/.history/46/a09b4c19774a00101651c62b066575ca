@@ -1,0 +1,7 @@
+package com.javaoopconceptsdemo;
+
+public class Flying extends Birds {
+	
+	
+
+}

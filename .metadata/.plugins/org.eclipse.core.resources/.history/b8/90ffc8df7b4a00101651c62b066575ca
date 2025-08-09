@@ -1,0 +1,7 @@
+package com.javaoopconceptsdemo;
+
+public class Pigeon extends Birds{
+	@override
+	
+
+}

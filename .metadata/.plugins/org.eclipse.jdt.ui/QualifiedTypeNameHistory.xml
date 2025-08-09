@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.javabasics.loops.LoopsDemo"/>
+    <fullyQualifiedTypeName name="com.javabasics.datatypes.DatatypesMain"/>
+    <fullyQualifiedTypeName name="com.javabasics.operators.OperatorsDemo"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="com.javastringoperations.StringMethods"/>
+    <fullyQualifiedTypeName name="com.javastringoperations.StringBufferDemo"/>
+    <fullyQualifiedTypeName name="com.javastringoperations.StringBasics"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="java.util.Iterator"/>
+    <fullyQualifiedTypeName name="java.util.Map.Entry"/>
+    <fullyQualifiedTypeName name="java.util.Set"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+</qualifiedTypeNameHistroy>

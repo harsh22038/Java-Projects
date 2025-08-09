@@ -1,0 +1,53 @@
+package com.javaoopconceptsdemo;
+
+//Parent class
+class Birds {
+ public void fly() {
+     System.out.println("This bird can fly");
+ }
+ 
+ public void describe() {
+     System.out.println("I am a bird");
+ }
+}
+
+//Child class 1 - Pigeon
+class Pigeon extends Birds {
+ @Override
+ public void fly() {
+     System.out.println("Pigeon flies in circles and can find its way home");
+ }
+ 
+ @Override
+ public void describe() {
+     System.out.println("I am a pigeon, often found in cities");
+ }
+}
+
+//Child class 2 - Kite (the bird, not the toy)
+class Kite extends Birds {
+ @Override
+ public void fly() {
+     System.out.println("Kite soars high in the sky, riding thermal currents");
+ }
+ 
+ @Override
+ public void describe() {
+     System.out.println("I am a kite, a bird of prey that soars gracefully");
+ }
+}
+
+//Child class 3 - Kiwi
+class Kiwi extends Birds {
+ @Override
+ public void fly() {
+     System.out.println("Kiwi cannot fly as it has small, undeveloped wings");
+ }
+ 
+ @Override
+ public void describe() {
+     System.out.println("I am a kiwi, a flightless bird from New Zealand");
+ }
+}
+
+

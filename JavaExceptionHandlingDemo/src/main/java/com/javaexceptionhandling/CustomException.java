@@ -1,0 +1,8 @@
+package com.javaexceptionhandling;
+
+public class CustomException extends Exception{
+	public CustomException(String message) {
+		super(message);
+	}
+
+}

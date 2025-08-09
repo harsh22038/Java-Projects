@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenCheckoutLocationPage">
+		<list key="scmUrl">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\harsh\eclipse-workspace\JavaIteratorsAndFrequencyMapsDemo\src\main\java\com\javaiteratorsandfrequencymaps\FrequencyMapsDemo.java"/>
+			<item value="C:\Users\harsh\eclipse-workspace\JavaExceptionHandlingDemo\src\main\java\com\javaexceptionhandling\PracticeExceptionProblems.java"/>
+			<item value="C:\Users\harsh\eclipse-workspace\JavaMultiThreadingDemo\src\main\java\com\javamultithreading\SyncDemo.java"/>
+			<item value="C:\Users\harsh\eclipse-workspace\AccessModifierdemo\src\main\java\com\accessmodifier\PackageUsageDemo.java"/>
+			<item value="C:\Users\harsh\eclipse-workspace\AccessModifierdemo\src\main\java\com\accessmodifier\Main.java"/>
+			<item value="C:\Users\harsh\eclipse-workspace\JavaStringOperations\src\main\java\com\javastringoperations\InterviewProblems.java"/>
+			<item value="C:\Users\harsh\eclipse-workspace\array-operations-demo\src\main\java\com\arrayoperations\PracticeProblems.java"/>
+			<item value="C:\Users\harsh\eclipse-workspace\java-basics\pom.xml"/>
+			<item value="C:\Users\harsh\eclipse-workspace\java-basics\src\main\java\com\javabasics\operators\OperatorsDemo.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenDependenciesWizardPage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.dsainjava"/>
+			<item value="com.javapatternsmathbasedlogicbuildingdemo"/>
+			<item value="com.javaiteratorsandfrequencymapsdemo"/>
+			<item value="com.javacollectionframeworksdemo"/>
+			<item value="com.javamultithreadingdemo"/>
+			<item value="com.javaexceptionhandlingdemo"/>
+			<item value="com.javaoopconcepts"/>
+			<item value="com.javastringoperations"/>
+			<item value="com.arrayoperationsdemo"/>
+			<item value="com"/>
+			<item value="com.javabasics"/>
+			<item value="com.main"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="DSAInJavaDemo"/>
+			<item value="JavaPatternsMathBasedLogicBuildingDemo"/>
+			<item value="JavaIteratorsAndFrequencyMapsDemo"/>
+			<item value="JavaCollectionFrameworksDemo"/>
+			<item value="JavaMultiThreadingDemo"/>
+			<item value="JavaExceptionHandlingDemo"/>
+			<item value="JavaOOPConceptsDemo"/>
+			<item value="JavaStringOperations"/>
+			<item value="array-operations-demo"/>
+			<item value="array-operations"/>
+			<item value="day2"/>
+			<item value="java-basics"/>
+			<item value="Employee"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>

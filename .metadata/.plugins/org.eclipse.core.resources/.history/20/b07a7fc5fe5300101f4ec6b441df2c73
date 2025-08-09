@@ -1,0 +1,45 @@
+package com.dsainjavademo;
+
+public class FloorCeilFinder {
+    public static void main(String[] args) {
+        int[] arr = {1, 3, 6, 8, 13};
+        int key = 4;
+
+        int floor = findFloorRecursive(arr, 0, arr.length - 1, key, -1);
+        int ceil = findCeilRecursive(arr, 0, arr.length - 1, key, -1);
+
+        System.out.println("Floor of " + key + " is: " + floor);
+        System.out.println("Ceil of " + key + " is: " + ceil);
+    }
+
+    // Recursive function to find floor
+    static int findFloorRecursive(int[] arr, int low, int high, int key, int floor) {
+        if (low > high) return floor;
+
+        int mid = (low + high) / 2;
+
+        if (arr[mid] == key) {
+            return arr[mid];
+        } else if (arr[mid] < key) {
+            return findFloorRecursive(arr, mid + 1, high, key, arr[mid]);
+        } else {
+            return findFloorRecursive(arr, low, mid - 1, key, floor);
+        }
+    }
+
+    // Recursive function to find ceil
+    static int findCeilRecursive(int[] arr, int low, int high, int key, int ceil) {
+        if (low > high) return ceil;
+
+        int mid = (low + high) / 2;
+
+        if (arr[mid] == key) {
+            return arr[mid];
+        } else if (arr[mid] > key) {
+            return findCeilRecursive(arr, low, mid - 1, key, arr[mid]);
+        } else {
+            return findCeilRecursive(arr, mid + 1, high, key, ceil);
+        }
+    }
+}
+
